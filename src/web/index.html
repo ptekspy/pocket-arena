@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pocket Arena wall</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <h1>Pocket Arena</h1>
+      <form id="controls" class="controls">
+        <label>
+          Mode
+          <select id="mode">
+            <option value="duels">Duels over the local link</option>
+            <option value="match">Arena match over the server</option>
+          </select>
+        </label>
+        <label>
+          Consoles
+          <select id="count">
+            <option>4</option>
+            <option selected>16</option>
+            <option>36</option>
+            <option>64</option>
+            <option>100</option>
+          </select>
+        </label>
+        <label>
+          Network
+          <select id="network"></select>
+        </label>
+        <label>
+          Seed
+          <input id="seed" type="number" min="0" value="1" />
+        </label>
+        <label>
+          Speed
+          <select id="speed">
+            <option value="1">1x</option>
+            <option value="2">2x</option>
+            <option value="4">4x</option>
+          </select>
+        </label>
+        <label class="check"><input id="takeover" type="checkbox" /> Play seat 1 (arrows, Z, X)</label>
+        <button id="restart" type="submit">Restart</button>
+        <button id="pause" type="button">Pause</button>
+        <button id="step" type="button">Step</button>
+      </form>
+    </header>
+    <p id="status" class="status" role="status"></p>
+    <main id="wall" class="wall" aria-label="Console screens"></main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

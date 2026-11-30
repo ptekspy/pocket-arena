@@ -1,0 +1,26 @@
+{
+  "name": "pocket-arena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Emulators for two invented game consoles and a shared multiplayer arena game.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "dev": "vite",
+    "web:build": "vite build",
+    "rom": "tsx src/tools/run.ts",
+    "debug": "tsx src/tools/debug.ts",
+    "match:local": "tsx src/tools/match-local.ts",
+    "match": "tsx src/tools/match.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
